@@ -1,0 +1,480 @@
+# word	pos	meaning_ko	nuance_ko
+abandon	동사	버리다, 포기하다	떠나거나 그만두다
+accept	동사	받아들이다	
+achieve	동사	성취하다, 이루다	노력 끝에 얻다
+admit	동사	인정하다; 입장을 허락하다	
+afford	동사	(돈·시간이) 여유가 있다	
+allow	동사	허락하다	
+appear	동사	나타나다; ~처럼 보이다	
+apply	동사	지원하다; 적용하다	
+appreciate	동사	감사하다; 진가를 알다	
+argue	동사	주장하다; 다투다	
+arrange	동사	준비하다, 정리하다	
+assume	동사	가정하다; (책임을) 맡다	
+attend	동사	참석하다, 다니다	
+avoid	동사	피하다	
+belong	동사	속하다	
+benefit	동사	도움이 되다, 혜택을 받다	
+blame	동사	탓하다	
+borrow	동사	빌리다	
+bother	동사	귀찮게 하다; 신경 쓰다	
+celebrate	동사	축하하다	
+challenge	동사	도전하다; 이의를 제기하다	
+choose	동사	고르다	
+claim	동사	주장하다; 청구하다	
+compare	동사	비교하다	
+complain	동사	불평하다	
+complete	동사	완료하다	
+concentrate	동사	집중하다	
+concern	동사	걱정하게 하다; 관련되다	
+conclude	동사	결론짓다; 끝내다	
+confirm	동사	확인하다, 확정하다	
+consider	동사	고려하다, 여기다	
+contain	동사	포함하다, 담다	
+continue	동사	계속하다	
+convince	동사	설득하다	
+create	동사	만들어 내다	
+decide	동사	결정하다	
+deliver	동사	배달하다; 전달하다	
+demand	동사/명사	요구하다; 수요, 요구	
+deny	동사	부인하다, 거부하다	
+describe	동사	묘사하다, 설명하다	
+deserve	동사	~할 자격이 있다	
+design	동사	설계하다, 디자인하다	
+determine	동사	결정하다; 알아내다	
+develop	동사	개발하다, 발전하다	
+discover	동사	발견하다	
+discuss	동사	논의하다	
+doubt	동사	의심하다	
+encourage	동사	격려하다, 장려하다	
+enjoy	동사	즐기다	
+ensure	동사	보장하다, 확실히 하다	
+escape	동사	탈출하다, 벗어나다	
+estimate	동사	추정하다	
+expect	동사	기대하다, 예상하다	
+explain	동사	설명하다	
+explore	동사	탐험하다, 살펴보다	
+express	동사	표현하다	
+extend	동사	연장하다, 확장하다	
+fail	동사	실패하다	
+fear	동사	두려워하다	
+forgive	동사	용서하다	
+gain	동사	얻다, 늘리다	
+gather	동사	모으다, 모이다	
+handle	동사	처리하다, 다루다	
+hesitate	동사	망설이다	
+hire	동사	고용하다, 빌리다	
+ignore	동사	무시하다	
+imagine	동사	상상하다	
+improve	동사	개선하다, 향상되다	
+include	동사	포함하다	
+increase	동사	늘리다, 증가하다	
+influence	동사/명사	영향을 주다; 영향력	
+insist	동사	고집하다, 주장하다	
+introduce	동사	소개하다, 도입하다	
+invest	동사	투자하다	
+involve	동사	포함하다, 관여시키다	
+judge	동사	판단하다	
+lack	동사/명사	부족하다; 부족, 결핍	
+lead	동사	이끌다	
+lend	동사	빌려주다	
+manage	동사	해내다; 관리하다	
+matter	동사	중요하다	
+mention	동사	언급하다	
+mind	동사	꺼리다, 신경 쓰다	
+miss	동사	놓치다; 그리워하다	
+notice	동사	알아차리다	
+obtain	동사	얻다	
+occur	동사	일어나다, 떠오르다	
+offer	동사	제공하다, 제안하다	
+order	동사	주문하다, 명령하다	
+owe	동사	빚지다, 신세를 지다	
+own	동사	소유하다	
+participate	동사	참가하다	
+perform	동사	수행하다, 공연하다	
+permit	동사	허가하다	
+persuade	동사	설득하다	
+prepare	동사	준비하다	
+pretend	동사	~인 척하다	
+prevent	동사	막다, 예방하다	
+produce	동사	생산하다, 만들어 내다	
+promise	동사	약속하다	
+protect	동사	보호하다	
+prove	동사	증명하다	
+provide	동사	제공하다	
+realize	동사	깨닫다, 실현하다	
+receive	동사	받다	
+recognize	동사	알아보다, 인정하다	
+recommend	동사	추천하다	
+reduce	동사	줄이다	
+refuse	동사	거절하다	
+regret	동사	후회하다	
+relate	동사	관련짓다, 공감하다	
+release	동사	발표하다, 풀어 주다	
+rely	동사	의지하다	
+remain	동사	남다	
+remind	동사	상기시키다	
+remove	동사	제거하다	
+repair	동사	수리하다	
+replace	동사	대체하다, 바꾸다	
+reply	동사	답하다	
+report	동사	보고하다	
+represent	동사	대표하다	
+require	동사	요구하다, 필요로 하다	
+rescue	동사	구조하다	
+respond	동사	응답하다, 반응하다	
+reveal	동사	드러내다, 밝히다	
+reward	동사	보상하다	
+satisfy	동사	만족시키다	
+search	동사	검색하다, 찾다	
+seem	동사	~처럼 보이다	
+seek	동사	찾다, 추구하다	
+select	동사	선택하다	
+serve	동사	제공하다, 근무하다	
+settle	동사	해결하다, 정착하다	
+share	동사	공유하다, 나누다	
+shift	동사	옮기다, 이동하다	
+solve	동사	해결하다	
+spend	동사	쓰다, 보내다	
+spread	동사	퍼뜨리다, 퍼지다	
+stand	동사	서다; 참다	
+stare	동사	바라보다	
+steal	동사	훔치다	
+struggle	동사	고군분투하다, 애쓰다	
+succeed	동사	성공하다	
+suffer	동사	고통받다, 겪다	
+suggest	동사	제안하다, 암시하다	
+supply	동사	공급하다	
+support	동사	지지하다, 지원하다	
+suppose	동사	추측하다, 가정하다	
+survive	동사	살아남다	
+suspect	동사	의심하다	
+switch	동사	바꾸다, 전환하다	
+tend	동사	~하는 경향이 있다	
+threaten	동사	위협하다	
+tolerate	동사	참다, 용인하다	
+treat	동사	대하다, 치료하다	
+trust	동사	믿다	
+urge	동사	촉구하다	
+value	동사/명사	소중히 여기다, 평가하다; 가치	
+waste	동사	낭비하다	
+wonder	동사/명사	궁금해하다; 경이, 궁금증	
+worry	동사	걱정하다	
+ability	명사	능력	
+access	명사	접근, 이용 권한	
+accident	명사	사고, 우연	
+advantage	명사	장점, 이점	
+advice	명사	조언	
+agreement	명사	합의, 동의	
+amount	명사	양, 금액	
+anxiety	명사	불안, 걱정	
+application	명사	지원서, 신청, 응용	
+appointment	명사	약속, 예약	
+argument	명사	논쟁, 주장	
+attitude	명사	태도	
+audience	명사	청중, 관객	
+authority	명사	권한, 당국	
+average	명사	평균	
+balance	명사	균형, 잔액	
+behavior	명사	행동, 태도	
+budget	명사	예산	
+career	명사	경력, 직업	
+cause	명사	원인, 명분	
+character	명사	성격, 등장인물	
+choice	명사	선택	
+circumstance	명사	상황, 환경	
+community	명사	공동체, 지역 사회	
+competition	명사	경쟁, 대회	
+condition	명사	조건, 상태	
+confidence	명사	자신감, 신뢰	
+confusion	명사	혼란	
+consequence	명사	결과, 영향	
+conversation	명사	대화	
+culture	명사	문화	
+customer	명사	고객	
+damage	명사	손해, 손상	
+decision	명사	결정	
+detail	명사	세부 사항	
+difference	명사	차이	
+difficulty	명사	어려움	
+direction	명사	방향, 지시	
+discussion	명사	토론, 논의	
+effort	명사	노력	
+emotion	명사	감정	
+environment	명사	환경	
+evidence	명사	증거	
+example	명사	예, 사례	
+experience	명사	경험	
+expert	명사	전문가	
+fact	명사	사실	
+failure	명사	실패	
+faith	명사	믿음, 신뢰	
+fault	명사	잘못, 결함	
+feature	명사	특징, 기능	
+feeling	명사	감정, 느낌	
+focus	명사	초점, 집중	
+freedom	명사	자유	
+habit	명사	습관	
+harm	명사	해, 피해	
+health	명사	건강	
+hint	명사	힌트, 암시	
+impact	명사	영향, 충격	
+impression	명사	인상	
+income	명사	소득	
+injury	명사	부상	
+interest	명사	관심, 이자	
+issue	명사	문제, 쟁점	
+journey	명사	여정	
+kindness	명사	친절	
+knowledge	명사	지식	
+lesson	명사	수업, 교훈	
+level	명사	수준, 단계	
+loss	명사	손실, 상실	
+luck	명사	행운, 운	
+memory	명사	기억, 추억	
+method	명사	방법	
+mistake	명사	실수	
+mood	명사	기분, 분위기	
+opportunity	명사	기회	
+option	명사	선택지	
+pain	명사	통증, 고통	
+patience	명사	인내심	
+performance	명사	공연, 성과	
+period	명사	기간, 시기	
+permission	명사	허가	
+personality	명사	성격	
+policy	명사	정책, 방침	
+possibility	명사	가능성	
+pressure	명사	압박, 압력	
+pride	명사	자부심, 자존심	
+process	명사	과정, 절차	
+progress	명사	진전, 진행	
+project	명사	프로젝트, 사업	
+purpose	명사	목적	
+quality	명사	품질, 자질	
+quantity	명사	양, 수량	
+reason	명사	이유	
+relationship	명사	관계	
+responsibility	명사	책임	
+result	명사	결과	
+risk	명사	위험	
+rule	명사	규칙	
+safety	명사	안전	
+salary	명사	급여	
+situation	명사	상황	
+skill	명사	기술, 능력	
+solution	명사	해결책	
+space	명사	공간, 우주	
+speed	명사	속도	
+standard	명사	기준, 표준	
+stress	명사	스트레스, 강조	
+success	명사	성공	
+suggestion	명사	제안	
+surprise	명사	놀라움	
+task	명사	과제, 일	
+technology	명사	기술	
+term	명사	용어, 기간, 조건	
+theory	명사	이론	
+thought	명사	생각	
+topic	명사	주제	
+tradition	명사	전통	
+trouble	명사	문제, 곤란	
+truth	명사	진실, 사실	
+victory	명사	승리	
+view	명사	관점, 경치	
+warning	명사	경고	
+weakness	명사	약점	
+absent	형용사	결석한, 없는	
+afraid	형용사	두려운, 걱정하는	
+anxious	형용사	불안한, 간절한	
+available	형용사	이용 가능한, 시간이 되는	
+aware	형용사	알고 있는, 인식하는	
+boring	형용사	지루한	
+brave	형용사	용감한	
+brief	형용사	짧은, 간단한	
+calm	형용사	차분한, 침착한	
+careful	형용사	조심하는, 세심한	
+careless	형용사	부주의한	
+certain	형용사	확실한, 특정한	
+cheerful	형용사	명랑한	
+comfortable	형용사	편안한	
+common	형용사	흔한, 공통의	
+complex	형용사	복잡한	
+confident	형용사	자신 있는	
+confused	형용사	혼란스러운	
+convenient	형용사	편리한	
+correct	형용사	올바른	
+crowded	형용사	붐비는	
+curious	형용사	호기심 많은	
+dangerous	형용사	위험한	
+deep	형용사	깊은	
+delicate	형용사	섬세한, 연약한	
+dependent	형용사	의존하는	
+disappointed	형용사	실망한	
+distant	형용사	먼, 쌀쌀한	
+eager	형용사	간절히 원하는	
+effective	형용사	효과적인	
+efficient	형용사	효율적인	
+embarrassed	형용사	당황한, 민망한	
+empty	형용사	비어 있는	
+entire	형용사	전체의	
+essential	형용사	필수적인	
+exact	형용사	정확한	
+excited	형용사	신난, 흥분한	
+expensive	형용사	비싼	
+familiar	형용사	익숙한, 친숙한	
+famous	형용사	유명한	
+favorite	형용사	가장 좋아하는	
+flexible	형용사	유연한, 융통성 있는	
+foreign	형용사	외국의, 낯선	
+formal	형용사	격식 있는	
+frequent	형용사	빈번한	
+fresh	형용사	신선한, 새로운	
+friendly	형용사	친절한, 다정한	
+frightened	형용사	겁먹은	
+generous	형용사	관대한, 너그러운	
+gentle	형용사	부드러운, 온화한	
+guilty	형용사	죄책감을 느끼는, 유죄의	
+harmful	형용사	해로운	
+healthy	형용사	건강한	
+heavy	형용사	무거운, 심한	
+helpful	형용사	도움이 되는	
+honest	형용사	정직한	
+hopeful	형용사	희망적인	
+huge	형용사	거대한	
+humble	형용사	겸손한	
+impossible	형용사	불가능한	
+independent	형용사	독립적인	
+informal	형용사	격식 없는, 비공식적인	
+interesting	형용사	흥미로운	
+jealous	형용사	질투하는	
+lazy	형용사	게으른	
+local	형용사	지역의, 현지의	
+lonely	형용사	외로운	
+loud	형용사	큰 소리의, 시끄러운	
+lucky	형용사	운이 좋은	
+mature	형용사	성숙한	
+mean	형용사	못된; 인색한	
+modern	형용사	현대적인	
+nervous	형용사	긴장한	
+normal	형용사	보통의, 정상적인	
+obvious	형용사	분명한, 뻔한	
+official	형용사	공식적인	
+ordinary	형용사	평범한	
+patient	형용사	참을성 있는	
+peaceful	형용사	평화로운	
+perfect	형용사	완벽한	
+personal	형용사	개인적인	
+pleasant	형용사	기분 좋은, 쾌활한	
+polite	형용사	예의 바른	
+popular	형용사	인기 있는	
+positive	형용사	긍정적인, 확실한	
+possible	형용사	가능한	
+powerful	형용사	강력한	
+practical	형용사	실용적인	
+precious	형용사	소중한	
+private	형용사	사적인, 비공개의	
+proper	형용사	적절한, 알맞은	
+proud	형용사	자랑스러운	
+public	형용사	공공의, 대중의	
+quiet	형용사	조용한	
+rare	형용사	드문, 희귀한	
+ready	형용사	준비된	
+realistic	형용사	현실적인	
+reasonable	형용사	합리적인, 무리 없는	
+recent	형용사	최근의	
+relaxed	형용사	느긋한, 편안한	
+reliable	형용사	믿을 만한	
+remarkable	형용사	놀라운, 주목할 만한	
+responsible	형용사	책임 있는	
+rude	형용사	무례한	
+safe	형용사	안전한	
+satisfied	형용사	만족한	
+serious	형용사	심각한, 진지한	
+severe	형용사	심한, 엄격한	
+shy	형용사	수줍은	
+similar	형용사	비슷한	
+simple	형용사	간단한, 단순한	
+sincere	형용사	진심 어린, 진솔한	
+slight	형용사	약간의, 사소한	
+smart	형용사	똑똑한, 멋진	
+soft	형용사	부드러운	
+special	형용사	특별한	
+strange	형용사	이상한, 낯선	
+strict	형용사	엄격한	
+strong	형용사	강한	
+stubborn	형용사	고집스러운	
+sudden	형용사	갑작스러운	
+suitable	형용사	적합한	
+surprised	형용사	놀란	
+tired	형용사	피곤한	
+tough	형용사	힘든, 단단한	
+traditional	형용사	전통적인	
+typical	형용사	전형적인	
+uncomfortable	형용사	불편한, 불쾌한	
+unfair	형용사	불공평한	
+unusual	형용사	특이한, 드문	
+upset	형용사	속상한, 화가 난	
+useful	형용사	유용한	
+valuable	형용사	귀중한, 값진	
+violent	형용사	폭력적인, 격렬한	
+visible	형용사	보이는, 눈에 띄는	
+weak	형용사	약한	
+weird	형용사	이상한, 별난	
+wide	형용사	넓은	
+willing	형용사	기꺼이 ~하는	
+wise	형용사	현명한	
+worried	형용사	걱정하는	
+actually	부사	사실은, 실제로	
+almost	부사	거의	
+already	부사	이미, 벌써	
+although	접속사	비록 ~이지만	
+anyway	부사	어쨌든, 그나저나	
+apparently	부사	보아하니, 듣자니	
+basically	부사	기본적으로, 근본적으로	
+besides	부사	게다가, 그 외에	
+briefly	부사	간단히, 잠깐	
+currently	부사	현재	
+definitely	부사	확실히, 꼭	
+especially	부사	특히	
+eventually	부사	결국, 마침내	
+exactly	부사	정확히, 바로 그거야	
+finally	부사	마침내, 드디어	
+fortunately	부사	다행히	
+frequently	부사	자주	
+gradually	부사	점차	
+however	부사	그러나, 하지만	
+immediately	부사	즉시	
+instead	부사	대신에	
+lately	부사	최근에	
+meanwhile	부사	그동안, 한편	
+moreover	부사	게다가	
+mostly	부사	대부분	
+nearly	부사	거의	
+necessarily	부사	반드시	
+obviously	부사	분명히, 뻔히	
+occasionally	부사	가끔	
+otherwise	부사	그렇지 않으면, 다른 방식으로	
+particularly	부사	특히	
+perhaps	부사	아마도	
+probably	부사	아마	
+recently	부사	최근에	
+regardless	부사	상관없이	
+seriously	부사	진심으로, 정말로	
+simply	부사	단순히, 그냥	
+slightly	부사	약간	
+suddenly	부사	갑자기	
+therefore	부사	따라서	
+though	부사	그래도, 하지만	
+ultimately	부사	궁극적으로	
+unfortunately	부사	불행히도, 아쉽게도	
+usually	부사	보통	
+virtually	부사	사실상, 거의	
+whereas	접속사	반면에	
+honestly	부사	솔직히	
+literally	부사	문자 그대로, 정말로	
+somehow	부사	어떻게든, 왠지	
+somewhat	부사	다소, 약간	
+pretty	부사	꽤	
+quite	부사	꽤, 상당히	
+rather	부사	꽤; 차라리	

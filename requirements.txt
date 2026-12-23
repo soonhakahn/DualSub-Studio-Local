@@ -1,0 +1,21 @@
+# DualSub Studio — macOS / Windows 10/11 (64비트), Python 3.10~3.12 권장
+# 기본값은 무료 모드입니다 (로컬 Whisper + 기존 Ollama qwen3.5:4b + 오프라인 분석기, API 키 불필요)
+PyQt6>=6.6,<6.13
+PyAudioWPatch>=0.2.12.7; sys_platform == "win32"
+numpy>=1.26,<3
+faster-whisper>=1.1.0,<2
+requests>=2.31
+# --- 화면 자막 OCR 모드 (100% 무료 · 로컬) ---
+# 화면 영역 캡처(mss) + 이미지 전처리(Pillow): 가볍고 Python 3.10~3.12 모두에서 안정적으로 설치됩니다.
+mss>=9.0
+pillow>=10.0
+#
+# [선택] 무료 OCR 엔진 — OCR 모드가 '자동'이면 아래 중 설치된 것을 우선순위대로 사용합니다. API 키·결제 없음.
+#   1) Windows 기본 OCR(Windows 10/11):  .venv\Scripts\python.exe -m pip install winocr
+#        → 가볍고 빠름. Python 3.11~3.12 권장 (winrt 런타임 패키지가 3.11+ 요구)
+#   2) RapidOCR (오프라인 ONNX):         .venv\Scripts\python.exe -m pip install rapidocr-onnxruntime
+#        → Python 3.10~3.12 지원, 설치 용량이 큼(onnxruntime 포함)
+#   3) Tesseract (pytesseract):           .venv\Scripts\python.exe -m pip install pytesseract  (Tesseract-OCR 본체 별도 설치)
+#
+# 필수 설치(requirements)가 실패하지 않도록 위 OCR 엔진들은 여기에 넣지 않았습니다.
+# setup.bat 이 winocr 설치를 선택적으로 자동 시도하며(실패해도 계속 진행), 안 되면 OCR 모드 안내를 따라 설치하세요.

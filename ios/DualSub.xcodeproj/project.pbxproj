@@ -1,0 +1,153 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 77;
+    objects = {
+        A00000000000000000000001 = {
+            isa = PBXProject;
+            attributes = { BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600; };
+            buildConfigurationList = A00000000000000000000010;
+            developmentRegion = ko;
+            knownRegions = (ko, en, Base);
+            mainGroup = A00000000000000000000002;
+            productRefGroup = A00000000000000000000003;
+            preferredProjectObjectVersion = 77;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (A00000000000000000000004, A00000000000000000000005);
+        };
+        A00000000000000000000002 = {
+            isa = PBXGroup;
+            children = (A00000000000000000000006, A00000000000000000000007, A00000000000000000000003);
+            sourceTree = "<group>";
+        };
+        A00000000000000000000003 = {
+            isa = PBXGroup; name = Products; sourceTree = "<group>";
+            children = (A00000000000000000000008, A00000000000000000000009);
+        };
+        A00000000000000000000004 = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = A00000000000000000000011;
+            buildPhases = (A00000000000000000000020, A00000000000000000000021, A00000000000000000000022);
+            buildRules = ();
+            dependencies = ();
+            fileSystemSynchronizedGroups = (A00000000000000000000006);
+            name = DualSub;
+            productName = DualSub;
+            productReference = A00000000000000000000008;
+            productType = "com.apple.product-type.application";
+        };
+        A00000000000000000000005 = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = A00000000000000000000012;
+            buildPhases = (A00000000000000000000023, A00000000000000000000024);
+            buildRules = ();
+            dependencies = (A00000000000000000000025);
+            fileSystemSynchronizedGroups = (A00000000000000000000007);
+            name = DualSubTests;
+            productName = DualSubTests;
+            productReference = A00000000000000000000009;
+            productType = "com.apple.product-type.bundle.unit-test";
+        };
+        A00000000000000000000006 = { isa = PBXFileSystemSynchronizedRootGroup; path = DualSub; sourceTree = "<group>"; };
+        A00000000000000000000007 = { isa = PBXFileSystemSynchronizedRootGroup; path = DualSubTests; sourceTree = "<group>"; };
+        A00000000000000000000008 = { isa = PBXFileReference; explicitFileType = wrapper.application; path = DualSub.app; sourceTree = BUILT_PRODUCTS_DIR; };
+        A00000000000000000000009 = { isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = DualSubTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+        A00000000000000000000010 = { isa = XCConfigurationList; buildConfigurations = (A00000000000000000000030, A00000000000000000000031); defaultConfigurationName = Release; };
+        A00000000000000000000011 = { isa = XCConfigurationList; buildConfigurations = (A00000000000000000000032, A00000000000000000000033); defaultConfigurationName = Release; };
+        A00000000000000000000012 = { isa = XCConfigurationList; buildConfigurations = (A00000000000000000000034, A00000000000000000000035); defaultConfigurationName = Release; };
+        A00000000000000000000020 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        A00000000000000000000021 = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        A00000000000000000000022 = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        A00000000000000000000023 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        A00000000000000000000024 = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        A00000000000000000000025 = { isa = PBXTargetDependency; target = A00000000000000000000004; targetProxy = A00000000000000000000026; };
+        A00000000000000000000026 = { isa = PBXContainerItemProxy; containerPortal = A00000000000000000000001; proxyType = 1; remoteGlobalIDString = A00000000000000000000004; remoteInfo = DualSub; };
+        A00000000000000000000030 = {
+            isa = XCBuildConfiguration;
+            name = Debug;
+            buildSettings = {
+                SDKROOT = iphoneos;
+                IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+                TARGETED_DEVICE_FAMILY = 1;
+                SWIFT_VERSION = 5.0;
+                CLANG_ENABLE_MODULES = YES;
+                SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+                ENABLE_TESTABILITY = YES;
+            };
+        };
+        A00000000000000000000031 = {
+            isa = XCBuildConfiguration;
+            name = Release;
+            buildSettings = {
+                SDKROOT = iphoneos;
+                IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+                TARGETED_DEVICE_FAMILY = 1;
+                SWIFT_VERSION = 5.0;
+                CLANG_ENABLE_MODULES = YES;
+                SWIFT_OPTIMIZATION_LEVEL = "-O";
+                ENABLE_TESTABILITY = NO;
+            };
+        };
+        A00000000000000000000032 = {
+            isa = XCBuildConfiguration;
+            name = Debug;
+            buildSettings = {
+                GENERATE_INFOPLIST_FILE = YES;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                PRODUCT_BUNDLE_IDENTIFIER = local.dualsub.app;
+                CURRENT_PROJECT_VERSION = 1;
+                MARKETING_VERSION = 1.0;
+                INFOPLIST_KEY_CFBundleDisplayName = "DualSub Studio";
+                INFOPLIST_KEY_NSMicrophoneUsageDescription = "실시간 자막을 위해 마이크로 주변 음성을 받습니다.";
+                INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "기기 내에서 한국어와 영어를 받아씁니다.";
+                INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+                INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+            };
+        };
+        A00000000000000000000033 = {
+            isa = XCBuildConfiguration;
+            name = Release;
+            buildSettings = {
+                GENERATE_INFOPLIST_FILE = YES;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                PRODUCT_BUNDLE_IDENTIFIER = local.dualsub.app;
+                CURRENT_PROJECT_VERSION = 1;
+                MARKETING_VERSION = 1.0;
+                INFOPLIST_KEY_CFBundleDisplayName = "DualSub Studio";
+                INFOPLIST_KEY_NSMicrophoneUsageDescription = "실시간 자막을 위해 마이크로 주변 음성을 받습니다.";
+                INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "기기 내에서 한국어와 영어를 받아씁니다.";
+                INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+                INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+            };
+        };
+        A00000000000000000000034 = {
+            isa = XCBuildConfiguration;
+            name = Debug;
+            buildSettings = {
+                GENERATE_INFOPLIST_FILE = YES;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                PRODUCT_BUNDLE_IDENTIFIER = local.dualsub.tests;
+                CURRENT_PROJECT_VERSION = 1;
+                MARKETING_VERSION = 1.0;
+                BUNDLE_LOADER = "$(TEST_HOST)";
+                TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DualSub.app/DualSub";
+            };
+        };
+        A00000000000000000000035 = {
+            isa = XCBuildConfiguration;
+            name = Release;
+            buildSettings = {
+                GENERATE_INFOPLIST_FILE = YES;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                PRODUCT_BUNDLE_IDENTIFIER = local.dualsub.tests;
+                CURRENT_PROJECT_VERSION = 1;
+                MARKETING_VERSION = 1.0;
+                BUNDLE_LOADER = "$(TEST_HOST)";
+                TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DualSub.app/DualSub";
+            };
+        };
+    };
+    rootObject = A00000000000000000000001;
+}

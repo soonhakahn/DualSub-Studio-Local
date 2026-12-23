@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+    <key>CFBundleIdentifier</key><string>local.dualsub.audio</string>
+    <key>CFBundleName</key><string>DualSubAudio</string>
+    <key>NSMicrophoneUsageDescription</key><string>선택한 기본 마이크에서 실시간 자막용 음성을 받습니다.</string>
+    <key>NSAudioCaptureUsageDescription</key><string>컴퓨터에서 재생되는 소리를 자막으로 변환합니다.</string>
+    <key>NSScreenCaptureUsageDescription</key><string>시스템 소리 자막에 오디오 트랙을 사용합니다.</string>
+</dict></plist>
